@@ -1,0 +1,11 @@
+Weather_Condition,jumlah_kecelakaan,kecelakaan_berat,rata_severity,persen_berat
+Fair,2543772,298044,2.13,11.72
+Mostly Cloudy,1012697,212388,2.22,20.97
+Cloudy,811487,115567,2.16,14.24
+Clear,808341,271222,2.37,33.55
+Partly Cloudy,696736,143138,2.22,20.54
+Overcast,382681,133746,2.39,34.95
+Light Rain,351843,80329,2.25,22.83
+Scattered Clouds,204762,71960,2.38,35.14
+Light Snow,127666,26783,2.25,20.98
+Fog,98755,12297,2.15,12.45

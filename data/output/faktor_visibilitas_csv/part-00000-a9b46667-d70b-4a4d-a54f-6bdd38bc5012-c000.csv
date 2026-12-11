@@ -1,0 +1,4 @@
+kategori_visibilitas,jumlah_kecelakaan,kecelakaan_berat,rata_severity,persen_berat
+Rendah (< 2 mil),244500,46830,2.22,19.15
+Cerah (> 5 mil),6752299,1304343,2.21,19.32
+Sedang (2-5 mil),520143,110735,2.23,21.29
